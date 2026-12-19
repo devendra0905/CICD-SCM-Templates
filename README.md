@@ -5,7 +5,7 @@ A centralized repository containing reusable **Source Code Management (SCM)** re
 ## Repository Structure
 
 ```text
-devops-scm-ci-hub/
+CICD-SCM-Templates/
 ├── scm/
 │   ├── git-commands.md        # Everyday Git commands & troubleshooting
 │   └── branching-strategy.md  # Git branching workflows (main, release, feature)
