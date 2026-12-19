@@ -7,7 +7,7 @@ A centralized repository containing reusable **Source Code Management (SCM)** re
 ```text
 CICD-SCM-Templates/
 ├── scm/
-│   ├── git-commands.md        # Everyday Git commands & troubleshooting
+│   ├── git-commands.sh        # Everyday Git commands & troubleshooting
 │   └── branching-strategy.md  # Git branching workflows (main, release, feature)
 ├── ci/
 │   ├── jenkins/
