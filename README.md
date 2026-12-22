@@ -1,4 +1,4 @@
-# CICDSCMTemplates
+# CICD-SCM-Templates
 
 # Release Notes
 
