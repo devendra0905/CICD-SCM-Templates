@@ -15,3 +15,7 @@ CICD-SCM-Templates/
 │   └── github-actions/
 │       └── ci-pipeline.yml    # GitHub Actions workflow configs
 └── README.md
+
+---
+
+For any query, please contact: [singh.devops2107@gmail.com](mailto:singh.devops2107@gmail.com)
